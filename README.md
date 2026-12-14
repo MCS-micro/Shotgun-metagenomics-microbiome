@@ -1,10 +1,7 @@
 # Shotgun-metagenomics-microbiome
-taxonomic profiling via nf-core taxprofiler in a HPC
 
-Here you find support files to run nf-core/taxprofiler v.1.2.6, using only Kraken2 and centrifuge as database. SEED is the project which data comes. 
+Fish microbiome analysis scripts and related materials
 
-Files:
-databases.csv - folder path to databases used
-run_seed_taxprofiler.sbatch - script to run taxprofiler analysis
-.config - configuration settings to allocate HPC resources
-nf-seed-stdo.output - pipeline feedback (tracking process)
+## License & Usage
+© 2026 Carolina Santos. All Rights Reserved.
+This repository is shared for viewing purposes only. No part of this code or analysis may be copied, modified, distributed, or used without explicit written permission from the author.
