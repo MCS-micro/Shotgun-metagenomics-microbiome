@@ -14,16 +14,16 @@ Launching `https://github.com/nf-core/taxprofiler` [cheeky_goldberg] DSL2 - revi
 ------------------------------------------------------
 
 Input/output options
-  input                        : /projects/F202415445PEXF1/dados/seed_rita/samplelist_seed_final.csv
-  databases                    : /projects/F202415445PEXF1/bd/databases.csv
-  outdir                       : /projects/F202415445PEXF1/analise/seed_results
+  input                        : /projects/number/dados/seed_rita/samplelist_seed_final.csv
+  databases                    : /projects/number/bd/databases.csv
+  outdir                       : /projects/number/analise/seed_results
 
 Preprocessing short-read QC options
   perform_shortread_qc         : true
 
 Preprocessing host removal options
   perform_shortread_hostremoval: true
-  hostremoval_reference        : /projects/F202415445PEXF1/genomes/GCF_013265735.2_USDA_OmykA_1.1_genomic.fna.gz
+  hostremoval_reference        : /projects/number/genomes/GCF_013265735.2_USDA_OmykA_1.1_genomic.fna.gz
 
 Preprocessing run merging options
   perform_runmerging           : true
@@ -43,12 +43,12 @@ Core Nextflow options
   revision                     : 1.2.6
   runName                      : cheeky_goldberg
   containerEngine              : singularity
-  launchDir                    : /projects/F202415445PEXF1
-  workDir                      : /projects/F202415445PEXF1/work
+  launchDir                    : /projects/number
+  workDir                      : /projects/number/work
   projectDir                   : /home/mcsantos/.nextflow/assets/nf-core/taxprofiler
   userName                     : mcsantos
   profile                      : singularity,host_removal
-  configFiles                  : /home/mcsantos/.nextflow/assets/nf-core/taxprofiler/nextflow.config, /projects/F202415445PEXF1/taxprofiler_nf.config
+  configFiles                  : /home/mcsantos/.nextflow/assets/nf-core/taxprofiler/nextflow.config, /projects/number/taxprofiler_nf.config
 
 !! Only displaying parameters that differ from the pipeline defaults !!
 ------------------------------------------------------
